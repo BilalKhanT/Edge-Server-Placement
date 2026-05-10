@@ -1,0 +1,10 @@
+matplotlib
+numpy
+pandas
+scipy
+seaborn
+scikit-learn
+shapely
+geopandas
+pulp
+h3
